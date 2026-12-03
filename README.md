@@ -13,3 +13,7 @@ New Era University
 2025 – Present
 
 ## Certification
+
+https://courses.cognitiveclass.ai/certificates/7a054603d6c54bc1824403594bd65fbf
+https://catalog-education.oracle.com/ords/certview/sharebadge?id=5CF9D349F9F354FC3C7C70F3B2181FE686F08285FF8481418D17907A250D7892
+https://catalog-education.oracle.com/pls/certview/sharebadge?id=7383C1E17512476098A65D2E6F23A5417CE510F092E9C1D9F1B6833A7F52D4E8
